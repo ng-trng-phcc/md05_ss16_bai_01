@@ -1,0 +1,26 @@
+dev profile activation: PASS
+dev PROFILE INFO: PASS
+dev PROFILE WARN: PASS
+dev PROFILE ERROR: PASS
+dev PROFILE TRACE suppression: PASS
+dev ROOT INFO: PASS
+dev ROOT WARN: PASS
+dev ROOT ERROR: PASS
+dev ROOT TRACE suppression: PASS
+prod profile activation: PASS
+prod PROFILE INFO: PASS
+prod PROFILE WARN: PASS
+prod PROFILE ERROR: PASS
+prod PROFILE TRACE suppression: PASS
+prod ROOT INFO: PASS
+prod ROOT WARN: PASS
+prod ROOT ERROR: PASS
+prod ROOT TRACE suppression: PASS
+dev PROFILE DEBUG: PASS
+prod PROFILE DEBUG suppression: PASS
+dev ROOT DEBUG: PASS
+prod ROOT DEBUG suppression: PASS
+dev effective levels: PASS
+prod effective levels: PASS
+prod all DEBUG and TRACE events suppressed: PASS
+Overall verification: PASS

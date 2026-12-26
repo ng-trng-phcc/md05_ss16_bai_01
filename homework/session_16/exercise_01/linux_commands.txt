@@ -1,0 +1,27 @@
+Các lệnh đã chạy (không bao gồm nội dung tạo tệp):
+cat /etc/os-release
+git --version
+gh --version
+gh auth status
+gh api user --jq .login
+java -version
+mvn --version
+free -h
+df -h .
+ls -la /home/white_ember/DevOps-Lab
+rg --files /home/white_ember/DevOps-Lab -g pom.xml -g build.gradle -g build.gradle.kts -g AGENTS.md
+cat /home/white_ember/DevOps-Lab/md05_ss13_bai_01/backend/pom.xml
+mvn -o clean package # thất bại: cache Maven chung chỉ đọc trong sandbox
+cp -a --reflink=auto /home/white_ember/.m2/repository/. /tmp/ss16-maven-cache/
+mvn -o -Dmaven.repo.local=/tmp/ss16-maven-cache clean package
+ timeout 30s java -jar target/logging-profile-demo.jar --spring.config.additional-location=file:docs/legacy/application.yml > docs/evidence/baseline-console.log 2>&1
+scripts/verify-log-profiles.sh | tee docs/evidence/verification-summary.txt
+# Script thực thi java -jar với --spring.profiles.active=dev và prod, timeout 30s, ghi console không lọc và kiểm tra.
+# Phân tích bằng Python regex trường severity; audit bằng rg và xem archive bằng unzip -l.
+# Ứng dụng non-web tự thoát; không có tiến trình cần dừng.
+# GitHub không thể truy cập do mạng sandbox; chưa xuất bản.
+
+# Tiếp tục: kiểm tra git status/log/remote và các YAML; xác nhận gh API trả 404.
+# hyprctl output create headless; dùng Vim/Kitty tại workspace 2, grim theo hình học cửa sổ; hyprctl output remove HEADLESS-1.
+# scripts/verify-log-profiles.sh chạy lại; lưu và khôi phục chính xác hai log đã đo trước đó.
+# Kiểm tra PNG bằng Pillow, duyệt ảnh, tính SHA-256; kiểm tra thông tin nhạy cảm trước xuất bản.
