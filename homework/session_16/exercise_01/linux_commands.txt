@@ -25,3 +25,6 @@ scripts/verify-log-profiles.sh | tee docs/evidence/verification-summary.txt
 # hyprctl output create headless; dùng Vim/Kitty tại workspace 2, grim theo hình học cửa sổ; hyprctl output remove HEADLESS-1.
 # scripts/verify-log-profiles.sh chạy lại; lưu và khôi phục chính xác hai log đã đo trước đó.
 # Kiểm tra PNG bằng Pillow, duyệt ảnh, tính SHA-256; kiểm tra thông tin nhạy cảm trước xuất bản.
+
+# Đã xuất bản repository công khai sau kiểm tra nội dung:
+gh repo create ng-trng-phcc/md05_ss16_bai_01 --public --source . --remote origin --push
